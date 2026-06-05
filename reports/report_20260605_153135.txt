@@ -1,0 +1,16 @@
+============================================================
+LOG ANALYSIS REPORT
+Generated: 2026-06-05 15:31:35
+============================================================
+
+Total Entries : 15
+Errors        : 4
+Warnings      : 3
+Criticals     : 1
+Start Time    : 2024-01-15 08:00:01
+End Time      : 2024-01-15 08:45:00
+Duration      : 0:44:59
+
+TOP ERRORS:
+  1. (3x) Database connection failed: timeout after 30s
+  2. (1x) Failed to process request: null pointer exception
