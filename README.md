@@ -1,8 +1,8 @@
-# 🔍 Python Log Analyzer
+# Python Log Analyzer
 
 A CLI tool that analyzes log files and generates detailed reports with error tracking, warning summaries, and statistics.
 
-## 🚀 Features
+## Features
 
 - Parses common log formats (INFO, WARNING, ERROR, DEBUG, CRITICAL)
 - Displays a formatted, color-coded report in the terminal
@@ -10,13 +10,13 @@ A CLI tool that analyzes log files and generates detailed reports with error tra
 - Saves reports as `.txt` files with timestamps
 - Built with Click (CLI) and Rich (terminal formatting)
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3.12+-blue?logo=python)
 ![Click](https://img.shields.io/badge/CLI-Click-green)
 ![Rich](https://img.shields.io/badge/UI-Rich-purple)
 
-## 📦 Installation
+## Installation
 
 ```bash
 git clone https://github.com/mariolkotsiai/python-log-analyzer.git
@@ -26,7 +26,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## 💻 Usage
+## Usage
 
 ```bash
 # Analyze a log file
@@ -39,7 +39,7 @@ python main.py logs/sample.log --save
 python main.py logs/sample.log --output reports/myreport.txt
 ```
 
-## 📊 Sample Output
+## Sample Output
 
 📂 Analyzing: logs/sample.log
 ┌─────────────────────────────────┐
@@ -56,7 +56,7 @@ python main.py logs/sample.log --output reports/myreport.txt
 (1x) Failed to process request: null pointer exception
 
 
-## 📁 Project Structure
+## Project Structure
 python-log-analyzer/
 ├── src/
 │   ├── parser.py      # Log file parser
@@ -68,6 +68,6 @@ python-log-analyzer/
 ├── main.py            # CLI entry point
 └── requirements.txt
 
-## 📄 License
+## License
 
 MIT License
